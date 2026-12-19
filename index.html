@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CGPA Pass/Fail Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="box">
+    <h2>CGPA Calculator</h2>
+
+    <input type="text" id="courseInput" placeholder="Course Name (e.g. Math)">
+    <input type="number" id="gradeInput" step="0.01" placeholder="Grade Point (0.0 - 4.0)">
+    <input type="number" id="creditInput" placeholder="Credit Hours (e.g. 3)">
+
+    <button onclick="addCourse()">Add Course</button>
+    <button class="calc-btn" onclick="calculateFinalCGPA()">Calculate Final CGPA</button>
+
+    <h3>Added Courses:</h3>
+    <ul id="courseList"></ul>
+
+    <h3 id="result"></h3>
+    <p id="message"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
